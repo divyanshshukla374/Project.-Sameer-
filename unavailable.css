@@ -1,0 +1,133 @@
+.unavailable-header {
+  min-height: 78px;
+}
+
+.unavailable-back-link {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.unavailable-main {
+  display: grid;
+  min-height: min(720px, calc(100vh - 160px));
+  padding: 70px 7%;
+  place-items: center;
+  background:
+    radial-gradient(
+      circle at 18% 20%,
+      rgba(245, 207, 97, 0.17) 0 8%,
+      transparent 8.2%
+    ),
+    radial-gradient(
+      circle at 82% 76%,
+      rgba(189, 30, 45, 0.08) 0 12%,
+      transparent 12.2%
+    ),
+    #f6f0e5;
+}
+
+.unavailable-card {
+  position: relative;
+  width: min(100%, 620px);
+  padding: clamp(32px, 7vw, 64px);
+  overflow: hidden;
+  border: 1px solid rgba(226, 215, 198, 0.85);
+  border-radius: 22px;
+  background: #fffdf8;
+  box-shadow: 0 22px 60px rgba(74, 52, 25, 0.08);
+  text-align: center;
+}
+
+.unavailable-card .eyebrow {
+  position: relative;
+  z-index: 1;
+}
+
+.unavailable-card h1 {
+  position: relative;
+  z-index: 1;
+  margin: 22px 0 15px;
+  font-family: var(--serif);
+  font-size: clamp(45px, 8vw, 68px);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+
+.unavailable-card h1 span {
+  color: var(--red);
+  font-style: italic;
+}
+
+.unavailable-card > p {
+  position: relative;
+  z-index: 1;
+  max-width: 440px;
+  margin: 0 auto 26px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.unavailable-home-button {
+  position: relative;
+  z-index: 1;
+}
+
+.unavailable-actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.unavailable-decoration {
+  position: absolute;
+  top: -90px;
+  right: -25px;
+  color: rgba(189, 30, 45, 0.055);
+  font-size: 270px;
+  line-height: 1;
+}
+
+.unavailable-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 82px;
+  padding: 0 10%;
+  border-top: 1px solid var(--line);
+  background: #fffaf0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.unavailable-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .unavailable-header {
+    min-height: 72px;
+    padding: 0 5%;
+  }
+
+  .unavailable-main {
+    min-height: calc(100vh - 144px);
+    padding: 45px 6%;
+  }
+
+  .unavailable-card .eyebrow {
+    font-size: 8px;
+  }
+
+  .unavailable-footer {
+    min-height: 72px;
+    padding: 0 6%;
+    gap: 12px;
+  }
+}

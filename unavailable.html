@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fffaf0" />
+    <meta
+      name="description"
+      content="This product is not available yet at Sameer Khan's shop."
+    />
+    <title>Coming Soon — Sameer Khan's Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./unavailable.css" />
+  </head>
+  <body class="unavailable-page">
+    <header class="site-header unavailable-header">
+      <a
+        class="owner-mark"
+        href="./index.html#home"
+        aria-label="Sameer Khan's shop home"
+      >
+        <span class="owner-icon" aria-hidden="true">S</span>
+        <span
+          >Sameer Khan<span class="owner-caption"
+            >your neighbourhood shop</span
+          ></span
+        >
+      </a>
+      <a class="unavailable-back-link" href="./index.html#home">← Home</a>
+    </header>
+    <main class="unavailable-main">
+      <section class="unavailable-card" aria-labelledby="unavailable-title">
+        <div class="unavailable-decoration" aria-hidden="true">✳</div>
+        <span class="eyebrow"
+          ><span class="eyebrow-dot"></span> A little note from Sameer Khan's
+          shop</span
+        >
+        <h1 id="unavailable-title">Coming <span>soon.</span></h1>
+        <p>
+          We apologize for the inconvenience. Unfortunately, we haven't started
+          selling this product yet. Thank you for your patience and
+          understanding.
+        </p>
+        <div class="unavailable-actions">
+          <a
+            class="button button-primary unavailable-home-button"
+            href="./index.html#home"
+            >Back to home <span aria-hidden="true">→</span></a
+          >
+          <a
+            class="next-product-link"
+            id="next-product-link"
+            href="./icecream.html"
+            >Next: Ice Cream <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="unavailable-footer">
+      <span class="footer-brand">amul<span>®</span></span>
+      <p>Amul — making every smile tasty.</p>
+      <p class="shop-offer">
+        <span aria-hidden="true">✦</span>
+        Visit Sameer Khan's shop to get the <strong>Bumper Offer!</strong>
+      </p>
+    </footer>
+    <script>
+      (function () {
+        var nextProductLink = document.getElementById("next-product-link");
+        if (
+          new URLSearchParams(window.location.search).get("product") ===
+          "paneer"
+        ) {
+          nextProductLink.href = "./chocolate.html";
+          nextProductLink.innerHTML =
+            'Next: Chocolate <span aria-hidden="true">→</span>';
+        }
+      })();
+    </script>
+  </body>
+</html>
